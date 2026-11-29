@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Upscaling models: fetched by wallcrop/get_models.py, not ours to redistribute here
+wallcrop/models/

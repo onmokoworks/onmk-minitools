@@ -1,0 +1,7 @@
+wxPython
+Pillow
+# Only for 高画質化 (upscaling). PyTorch itself is installed separately so the CUDA build can be chosen:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+numpy
+spandrel
+safetensors
