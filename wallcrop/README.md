@@ -54,9 +54,11 @@ py -3 -m venv .venv
 
 モデルを個別に取得するには `python get_models.py illust_detail` のようにキーを指定します。
 
-## モデルについて
+## ライセンス
 
-モデルはこのリポジトリには含まれず、`get_models.py` が配布元から取得します。いずれも CC BY-NC-SA 4.0（非商用）です。
+WallCrop のコードは [MIT License](../LICENSE) です。
+
+モデルはこのリポジトリには含まれず、`get_models.py` が配布元から取得します。モデルは MIT ではなく、いずれも CC BY-NC-SA 4.0（非商用）です。
 
 - [IllustrationJaNai V3](https://github.com/the-database/MangaJaNai) — the-database
 - [AnimeSharpV4](https://huggingface.co/Kim2091/2x-AnimeSharpV4) — Kim2091
